@@ -1,6 +1,6 @@
 QWalk is a program developed to perform high accuracy quantum Monte Carlo calculations of electronic structure in molecules and solids.  It is specifically designed as a research vehicle for new algorithms and method developments, as well as being able to scale up to large system sizes. 
 
-QWalk is freely available for [http://www.qwalk.org/register.html download].  We only ask that
+QWalk is freely available for [download](http://www.qwalk.org/register.html).  We only ask that
 you let us know who you are before you download it, to help with funding. 
 
 ## For users 
