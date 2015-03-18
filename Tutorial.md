@@ -92,7 +92,7 @@ and run
 $ qwalk ch4.hf
 ```
 
-> Run
+Run
 ```
 $ gosling ch4.hf.log
 ```
@@ -155,7 +155,7 @@ You can evaluate the properties of this wave function in the same way as we did 
 ```
 $ qwalk ch4.vmc 
 ```
-and the analyzing the run by running
+and then
 ```
 $ gosling ch4.vmc.log 
 ```
@@ -178,7 +178,7 @@ Other than the timestep parameter, the DMC runs are performed the same as VMC.  
 $ qwalk ch4.dmc 
 ```
 
-and analyze the results using
+and then
 ```
 $ gosling ch4.dmc.log
 ```
