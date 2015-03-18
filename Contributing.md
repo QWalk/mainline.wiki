@@ -17,23 +17,29 @@ hg update
 ```
 
 Perform your changes and save them to your local repository
-
-  * hg commit
+```
+hg commit
+```
 
 Keep up-to-date with the mainline by occasionally pulling
-
-  * hg pull
+```
+hg pull
+```
 
 When you're ready to get your code in the mainline:
 
-  * hg pull https://qwalk.googlecode.com/hg/qwalk
-  * hg update
-  * Make sure that nothing is broken(i.e., compile and test your code)
-  * hg bundle changes.hg https://qwalk.googlecode.com/hg/qwalk
-  * email the changes.hg to Lucas as an attachment
+```
+hg pull https://qwalk.googlecode.com/hg/qwalk
+hg update
+```
+Make sure that nothing is broken(i.e., compile and test your code)
+```
+hg bundle changes.hg https://qwalk.googlecode.com/hg/qwalk
+```
+email the changes.hg to Lucas as an attachment
 
 Integrating patches (reminder to the maintainer)
-
-  * hg unbundle changes.hg
-  * hg update
-
+```
+hg unbundle changes.hg
+hg update
+```
