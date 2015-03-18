@@ -9,11 +9,12 @@ Follow the directions on github for [Forking](https://help.github.com/articles/f
 First, you'll need to install [Mercurial](http://www.selenic.com/mercurial), which is available for Windows, Linux, and Mac. Next, you'll have to install [Hggit](http://hg-git.github.io). 
 
 Initialize your QWalk development directory:
-
-  * mkdir qwalk; cd qwalk
-  * hg init
-  * hg clone  git://github.com/qwalk/mainline.git
-  * hg update
+```
+mkdir qwalk; cd qwalk
+hg init
+hg clone  git://github.com/qwalk/mainline.git
+hg update
+```
 
 Perform your changes and save them to your local repository
 
