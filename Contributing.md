@@ -1,14 +1,17 @@
 First go to the [documentation](http://www.qwalk.org/docs) page and click on "Graphical class Hierarchy".  This is an incredibly useful device that lets you see the major players in the code.  Particularly important class types are Method, Wavefunction/Wavefunction\_data, Basis\_function, and Sample\_point/System.  These are the ones that have the most children.
 
+## Developing using Git
 
-## Developing using Mercurial ##
+Follow the directions on github for [Forking](https://help.github.com/articles/fork-a-repo/) a repository.
 
-This is the preferred method of developing.  First, you'll need to install [Mercurial](http://www.selenic.com/mercurial), which is available for Windows, Linux, and Mac
+## Developing using Mercurial 
+
+First, you'll need to install [Mercurial](http://www.selenic.com/mercurial), which is available for Windows, Linux, and Mac. Next, you'll have to install [Hggit](http://hg-git.github.io). 
 
 Initialize your QWalk development directory:
-  * mkdir qwalk\_devel
+  * mkdir qwalk; cd qwalk
   * hg init
-  * hg pull https://qwalk.googlecode.com/hg/qwalk
+  * hg clone  git://github.com/qwalk/mainline.git
   * hg update
 Perform your changes and save them to your local repository
   * hg commit
@@ -25,5 +28,3 @@ Integrating patches (reminder to the maintainer)
   * hg unbundle changes.hg
   * hg update
 
-Pushing changes:
-  * hg push https://qwalk.googlecode.com/hg/qwalk
