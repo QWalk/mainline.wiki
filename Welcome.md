@@ -14,7 +14,7 @@ When starting, go in this order.
  * [Paper](http://dx.doi.org/10.1016/j.jcp.2009.01.017)
 
 ## For developers 
- * [Contributing]
+ * [Contributing](Contributing)
 
 ## Acknowledgements 
 The development of the QWalk code has been aided by a number of generous grants.  These include:
