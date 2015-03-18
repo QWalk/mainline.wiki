@@ -6,7 +6,7 @@ you let us know who you are before you download it, to help with funding.
 ## For users 
 When starting, go in this order.
 
- * Introductory [http://nanohub.org/resources/2816 tutorial video]
+ * Introductory [http://nanohub.org/resources/2816](tutorial video)
  * Try the [http://www.nanohub.org/resources/2814/ learning tool] (free registration on NanoHUB)
  * [http://www.qwalk.org/register.html Download]
  * [http://code.google.com/p/qwalk/wiki/Tutorial Tutorial]
