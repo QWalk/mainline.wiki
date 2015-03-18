@@ -7,14 +7,14 @@ you let us know who you are before you download it, to help with funding.
 When starting, go in this order.
 
  * Introductory [tutorial video](http://nanohub.org/resources/2816)
- * Try the [http://www.nanohub.org/resources/2814/ learning tool] (free registration on NanoHUB)
- * [http://www.qwalk.org/register.html Download]
- * [http://code.google.com/p/qwalk/wiki/Tutorial Tutorial]
- * [http://www.qwalk.org/docs/docs Manual]
- * [http://dx.doi.org/10.1016/j.jcp.2009.01.017 Paper]
+ * Try the [learning tool](http://www.nanohub.org/resources/2814/) (free registration on NanoHUB)
+ * [Download releases](http://www.qwalk.org/register.html)
+ * [Tutorial](Tutorial)
+ * [Manual](http://www.qwalk.org/docs/docs Manual)
+ * [Paper](http://dx.doi.org/10.1016/j.jcp.2009.01.017)
 
 ## For developers 
- * [http://code.google.com/p/qwalk/wiki/Contributing Contributing]
+ * [Contributing](http://code.google.com/p/qwalk/wiki/Contributing Contributing)
 
 ## Acknowledgements 
 The development of the QWalk code has been aided by a number of generous grants.  These include:
