@@ -1,5 +1,5 @@
 We will energy-optimize a 3-body Jastrow. First, 
-(variance optimize)[http://www.qwalk.org/docs/docs/Optimize_methodDoc.html]:
+[variance optimize](http://www.qwalk.org/docs/docs/Optimize_methodDoc.html]):
 ```
 method { optimize } 
 include qw.sys
