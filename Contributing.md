@@ -2,7 +2,7 @@ First go to the [documentation](http://www.qwalk.org/docs) page and click on "Gr
 
 ## Developing using Git
 
-Follow the directions on github for [Forking](https://help.github.com/articles/fork-a-repo/) a repository.
+Follow the directions on github for [forking](https://help.github.com/articles/fork-a-repo/) a repository.
 
 ## Developing using Mercurial 
 
