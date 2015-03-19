@@ -15,3 +15,4 @@ This is a space for tutorials and howto's. The [manual](http://www.qwalk.org/doc
 
  * [Dealing with version control](Contributing)
  * [Guide to coding](Code-guide)
+ * [Adding a module](Adding-a-module)
