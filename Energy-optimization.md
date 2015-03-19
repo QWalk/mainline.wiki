@@ -8,7 +8,7 @@ wf2 { include qw.jast3 }
 }
 ```
 
-The LINEAR method cannot optimize the shape of the Jastrow factor, so perform the following command:
+The [LINEAR](http://www.qwalk.org/docs/docs/Linear_methodDoc.html) method cannot optimize the shape of the Jastrow factor, so perform the following command:
 ```
 sed s/OPTIMIZEBASIS//g qw.opt.wfout > fixed_basis.wf
 ```
