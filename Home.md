@@ -1,9 +1,10 @@
 This is a space for tutorials and howto's
 
-## Basic tutorials
+## Tutorials for common problems
 
  * [Start here](Tutorial)
  * [Excited states](Excited-states)
+ * [Energy optimization](Energy-optimization)
 
 ## Developing
 
