@@ -1,4 +1,3 @@
-**Note!  This uses features implemented in late April 2010.  Older versions of QWalk will not work**
 
 # Brief #
 
