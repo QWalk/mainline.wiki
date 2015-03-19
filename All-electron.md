@@ -12,8 +12,10 @@ In the .basis file, change so each BASIS section has something like the followin
  cusp_matching 0.1
 ```
 
-In VMC and DMC, use the keyword dynamics { UNR }.
-
+In VMC and DMC, use the keyword 
+```
+dynamics { UNR }.
+```
 
 # Details #
 
