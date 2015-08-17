@@ -10,7 +10,7 @@ This is a space for tutorials and howto's. The [manual](http://www.qwalk.org/doc
 ## Advanced tasks
  
  * [All-electron](All-electron)
- * [Autogen](Autogen) Automatically running QMC calculations
+ * [Autogen](Autogen): Automatically running QMC calculations
 
 ## Developing
 
