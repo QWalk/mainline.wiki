@@ -1,15 +1,16 @@
 This is a space for tutorials and howto's. The [manual](http://www.qwalk.org/docs/docs/) also contains a lot of useful information.
 
-## Tutorials for common usage
+## Tutorials for typical usage
 
  * [Start here](Tutorial)
  * [Excited states](Excited-states)
  * [Energy optimization](Energy-optimization)
  * [Trace files](Trace-files)
 
-## More specific tutorials
+## Advanced tasks
  
  * [All-electron](All-electron)
+ * [Autogen](Autogen) Automatically running QMC calculations
 
 ## Developing
 
