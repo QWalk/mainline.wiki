@@ -18,6 +18,10 @@ Polymorphism is a powerful feature of C++, but it does come at a slight cost in 
 
 Encapsulation is the principle of separating different parts of the code as much as possible.  Functions should have as few parameters and const parameters when possible.  Global variables are not allowed (there are about three, but they're there for very good reasons).  Do not depend on internal structure of other pieces of code.  The ideal case is that for a piece of code, someone without any experience with QWalk can understand it without opening another file.
 
+## Tests ##
+
+Test your code carefully, and make sure that you didn't break anything else!  While we have not been particularly good at unit tests (method { TEST } is just about it), if you can think of a way to make a unit test for your code, do so.
+
 ## Comments ##
 
 Always document what you're trying to accomplish with your contribution and what the code is supposed to do.  This includes how to use it. How you're accomplishing it can usually be understood from the code.  If it's particularly tricky, document it.
