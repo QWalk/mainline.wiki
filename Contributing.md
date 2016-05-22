@@ -1,4 +1,3 @@
-First go to the [documentation](http://www.qwalk.org/docs/docs) page and click on "Graphical class Hierarchy".  This is an incredibly useful device that lets you see the major players in the code.  Particularly important class types are Method, Wavefunction/Wavefunction\_data, Basis\_function, and Sample\_point/System.  These are the ones that have the most children.
 
 ## Developing using Git
 
