@@ -1,3 +1,6 @@
+First, use doxygen to see a graphical representation of the code. Go to qwalk/src and type 'doxygen'.  You need dot installed. Then find the 'graphical class hierarchy.' This is an incredibly useful device that lets you see the major players in the code.  Particularly important class types are Method, Wavefunction/Wavefunction\_data, Basis\_function, and Sample\_point/System.  These are the ones that have the most children.
+
+
 # Coding #
 
   * Don't repeat code
