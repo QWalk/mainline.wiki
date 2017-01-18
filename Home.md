@@ -1,4 +1,4 @@
-This is a space for tutorials and howto's. The [manual](http://www.qwalk.org/docs/docs/) also contains a lot of useful information.
+This is a space for tutorials and howto's. The [manual](http://www.qwalk.org/docs/) also contains a lot of useful information.
 
 ## Tutorials for typical usage
 
